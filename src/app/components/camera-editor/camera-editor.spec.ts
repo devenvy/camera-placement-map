@@ -1,8 +1,8 @@
 import { type ComponentFixture, TestBed } from '@angular/core/testing';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 
-import { CameraEditorComponent } from './camera-editor';
 import { CameraService } from '../../services/camera.service';
+import { CameraEditorComponent } from './camera-editor';
 
 import type { Camera } from '../../models/camera.model';
 

@@ -1,10 +1,10 @@
 import { type ComponentFixture, TestBed } from '@angular/core/testing';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
-import { SidebarComponent } from './sidebar';
 import { BuildingService } from '../../services/building.service';
 import { CameraService } from '../../services/camera.service';
 import { SettingsService } from '../../services/settings.service';
+import { SidebarComponent } from './sidebar';
 
 import type { MapComponent } from '../map/map';
 
