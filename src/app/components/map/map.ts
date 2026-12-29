@@ -13,11 +13,11 @@ import {
 import * as L from 'leaflet';
 import { GeoSearchControl, OpenStreetMapProvider } from 'leaflet-geosearch';
 
-import { BingTileLayer } from './bing-tile-layer';
 import { type BuildingPolygon, BuildingService } from '../../services/building.service';
 import { CameraService } from '../../services/camera.service';
 import { SettingsService } from '../../services/settings.service';
 import { computeSimpleFov, computeVisibilityFov } from '../../utils/visibility';
+import { BingTileLayer } from './bing-tile-layer';
 
 import type { Camera } from '../../models/camera.model';
 

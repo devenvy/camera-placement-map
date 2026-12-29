@@ -2,11 +2,11 @@ import { type ComponentFixture, TestBed } from '@angular/core/testing';
 import * as L from 'leaflet';
 import { afterEach, beforeEach, describe, expect, it, type MockInstance, vi } from 'vitest';
 
-import { MapComponent } from './map';
 import { type BuildingPolygon, BuildingService } from '../../services/building.service';
 import { CameraService } from '../../services/camera.service';
 import { SettingsService } from '../../services/settings.service';
 import { computeSimpleFov, toLatLng } from '../../utils/visibility';
+import { MapComponent } from './map';
 
 import type { Camera } from '../../models/camera.model';
 
